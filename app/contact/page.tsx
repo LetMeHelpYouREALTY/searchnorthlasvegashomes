@@ -64,11 +64,6 @@ export default function ContactPage() {
                 <p className="font-medium text-gray-900">Dr. Jan Duffy, REALTOR®</p>
                 <p className="text-gray-600">Berkshire Hathaway HomeServices Nevada Properties</p>
                 <p className="text-gray-600">Nevada License S.0197614.LLC</p>
-                <p className="text-gray-600 mt-3">
-                  8850 W. Sunset Rd, Suite 200
-                  <br />
-                  Las Vegas, NV 89148
-                </p>
               </div>
             </aside>
           </div>
