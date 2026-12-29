@@ -64,7 +64,7 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">Resources</h3>
             <ul className="space-y-2">
-              <li><Link href="/guides" className="text-gray-300 hover:text-white">Buying & Selling Guides</Link></li>
+              <li><Link href="/resources" className="text-gray-300 hover:text-white">Buying & Selling Guides</Link></li>
               <li><Link href="/guides/first-time-buyer" className="text-gray-300 hover:text-white">First-Time Buyer Guide</Link></li>
               <li><Link href="/reports" className="text-gray-300 hover:text-white">Market Reports</Link></li>
               <li><Link href="/blog" className="text-gray-300 hover:text-white">Blog</Link></li>
@@ -83,8 +83,6 @@ export function Footer() {
               <p>Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC</p>
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link href="/privacy" className="text-gray-400 hover:text-white text-sm">Privacy Policy</Link>
-              <Link href="/terms" className="text-gray-400 hover:text-white text-sm">Terms of Service</Link>
               <Link href="/sitemap.xml" className="text-gray-400 hover:text-white text-sm">Sitemap</Link>
             </div>
           </div>

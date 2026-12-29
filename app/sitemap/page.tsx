@@ -125,7 +125,7 @@ export default function SitemapPage() {
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Resources & Guides</h2>
               <ul className="space-y-3">
                 <li>
-                  <Link href="/guides" className="text-blue-600 hover:text-blue-800 font-medium">Buying & Selling Guides</Link>
+                  <Link href="/resources" className="text-blue-600 hover:text-blue-800 font-medium">Buying & Selling Guides</Link>
                   <p className="text-gray-600 text-sm">Comprehensive guides for real estate transactions</p>
                 </li>
                 <li>
