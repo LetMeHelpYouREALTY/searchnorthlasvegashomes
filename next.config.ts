@@ -10,6 +10,13 @@ const config: NextConfig = {
       fullUrl: true,
     },
   },
+  // These pages listed webinars and videos that were never made, so send visitors to the real guides and tools.
+  redirects: async () => [
+    { source: "/webinars", destination: "/resources", permanent: true },
+    { source: "/webinars/:path*", destination: "/resources", permanent: true },
+    { source: "/videos", destination: "/resources", permanent: true },
+    { source: "/videos/:path*", destination: "/resources", permanent: true },
+  ],
   rewrites: async () => [
     { source: "/healthz", destination: "/api/health" },
     { source: "/api/healthz", destination: "/api/health" },

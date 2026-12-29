@@ -43,8 +43,8 @@ export default function BlogPage() {
                 <p className="text-gray-600 mb-4">
                   Discover the latest market trends, including price movements, inventory levels, and what to expect in the coming months.
                 </p>
-                <Button href="/blog/north-las-vegas-market-trends-december-2024" className="text-blue-600 hover:text-blue-700">
-                  Read More →
+                <Button href="/blog/market-update-2024" className="text-blue-600 hover:text-blue-700">
+                  Read the market update →
                 </Button>
               </div>
             </article>
@@ -63,8 +63,8 @@ export default function BlogPage() {
                 <p className="text-gray-600 mb-4">
                   Essential tips and strategies for first-time homebuyers navigating the North Las Vegas real estate market.
                 </p>
-                <Button href="/blog/first-time-homebuyer-tips-north-las-vegas" className="text-green-600 hover:text-green-700">
-                  Read More →
+                <Button href="/guides/first-time-buyer" className="text-green-600 hover:text-green-700">
+                  Read the guide →
                 </Button>
               </div>
             </article>
@@ -83,8 +83,8 @@ export default function BlogPage() {
                 <p className="text-gray-600 mb-4">
                   Explore the best investment opportunities and emerging neighborhoods in North Las Vegas for real estate investors.
                 </p>
-                <Button href="/blog/investment-opportunities-north-las-vegas" className="text-purple-600 hover:text-purple-700">
-                  Read More →
+                <Button href="/guides/investment" className="text-purple-600 hover:text-purple-700">
+                  Read the guide →
                 </Button>
               </div>
             </article>
@@ -118,8 +118,8 @@ export default function BlogPage() {
                     Learn professional staging techniques that can help you sell your home faster and for more money in the competitive North Las Vegas market.
                   </p>
                   <div className="flex items-center justify-between">
-                    <Button href="/blog/stage-home-maximum-value-north-las-vegas" className="text-orange-600 hover:text-orange-700">
-                      Read Full Article →
+                    <Button href="/guides/home-staging" className="text-orange-600 hover:text-orange-700">
+                      Read the guide →
                     </Button>
                     <span className="text-sm text-gray-500">5 min read</span>
                   </div>
@@ -145,8 +145,8 @@ export default function BlogPage() {
                     Compare the real estate markets of North Las Vegas and Las Vegas to determine which area offers the best value and opportunities for your needs.
                   </p>
                   <div className="flex items-center justify-between">
-                    <Button href="/blog/north-las-vegas-vs-las-vegas-market-comparison" className="text-red-600 hover:text-red-700">
-                      Read Full Article →
+                    <Button href="/market-insights" className="text-red-600 hover:text-red-700">
+                      See market insights →
                     </Button>
                     <span className="text-sm text-gray-500">8 min read</span>
                   </div>
@@ -172,8 +172,8 @@ export default function BlogPage() {
                     Stay informed about current mortgage rate trends and understand how they impact your home buying power in North Las Vegas.
                   </p>
                   <div className="flex items-center justify-between">
-                    <Button href="/blog/mortgage-rate-trends-north-las-vegas-buyers" className="text-teal-600 hover:text-teal-700">
-                      Read Full Article →
+                    <Button href="/tools/mortgage-calculator" className="text-teal-600 hover:text-teal-700">
+                      Try the mortgage calculator →
                     </Button>
                     <span className="text-sm text-gray-500">6 min read</span>
                   </div>
@@ -200,8 +200,8 @@ export default function BlogPage() {
               </div>
               <h3 className="text-lg font-semibold mb-2 text-gray-900">Market Updates</h3>
               <p className="text-gray-600 mb-4">Latest market trends and analysis</p>
-              <Button href="/blog/category/market-updates" className="text-blue-600 hover:text-blue-700">
-                View Articles
+              <Button href="/market-insights" className="text-blue-600 hover:text-blue-700">
+                See market insights →
               </Button>
             </div>
 
@@ -214,8 +214,8 @@ export default function BlogPage() {
               </div>
               <h3 className="text-lg font-semibold mb-2 text-gray-900">Buying Guides</h3>
               <p className="text-gray-600 mb-4">Tips and strategies for buyers</p>
-              <Button href="/blog/category/buying-guides" className="text-green-600 hover:text-green-700">
-                View Articles
+              <Button href="/resources" className="text-green-600 hover:text-green-700">
+                See all guides →
               </Button>
             </div>
 
@@ -227,8 +227,8 @@ export default function BlogPage() {
               </div>
               <h3 className="text-lg font-semibold mb-2 text-gray-900">Investment</h3>
               <p className="text-gray-600 mb-4">Real estate investment insights</p>
-              <Button href="/blog/category/investment" className="text-purple-600 hover:text-purple-700">
-                View Articles
+              <Button href="/guides/investment" className="text-purple-600 hover:text-purple-700">
+                Read the guide →
               </Button>
             </div>
 
@@ -240,8 +240,8 @@ export default function BlogPage() {
               </div>
               <h3 className="text-lg font-semibold mb-2 text-gray-900">Selling Tips</h3>
               <p className="text-gray-600 mb-4">Strategies for successful selling</p>
-              <Button href="/blog/category/selling-tips" className="text-orange-600 hover:text-orange-700">
-                View Articles
+              <Button href="/guides/selling-strategy" className="text-orange-600 hover:text-orange-700">
+                Read the guide →
               </Button>
             </div>
           </div>
@@ -299,28 +299,28 @@ export default function BlogPage() {
           </h2>
           
           <div className="flex flex-wrap justify-center gap-3">
-            <Button href="/blog/tag/north-las-vegas" className="bg-blue-100 text-blue-800 hover:bg-blue-200 px-4 py-2 rounded-full">
+            <Button href="/neighborhoods" className="bg-blue-100 text-blue-800 hover:bg-blue-200 px-4 py-2 rounded-full">
               North Las Vegas
             </Button>
-            <Button href="/blog/tag/market-trends" className="bg-green-100 text-green-800 hover:bg-green-200 px-4 py-2 rounded-full">
+            <Button href="/market-insights" className="bg-green-100 text-green-800 hover:bg-green-200 px-4 py-2 rounded-full">
               Market Trends
             </Button>
-            <Button href="/blog/tag/first-time-buyers" className="bg-purple-100 text-purple-800 hover:bg-purple-200 px-4 py-2 rounded-full">
+            <Button href="/guides/first-time-buyer" className="bg-purple-100 text-purple-800 hover:bg-purple-200 px-4 py-2 rounded-full">
               First-Time Buyers
             </Button>
-            <Button href="/blog/tag/investment" className="bg-orange-100 text-orange-800 hover:bg-orange-200 px-4 py-2 rounded-full">
+            <Button href="/guides/investment" className="bg-orange-100 text-orange-800 hover:bg-orange-200 px-4 py-2 rounded-full">
               Investment
             </Button>
-            <Button href="/blog/tag/mortgage" className="bg-red-100 text-red-800 hover:bg-red-200 px-4 py-2 rounded-full">
+            <Button href="/tools/mortgage-calculator" className="bg-red-100 text-red-800 hover:bg-red-200 px-4 py-2 rounded-full">
               Mortgage
             </Button>
-            <Button href="/blog/tag/home-staging" className="bg-teal-100 text-teal-800 hover:bg-teal-200 px-4 py-2 rounded-full">
+            <Button href="/guides/home-staging" className="bg-teal-100 text-teal-800 hover:bg-teal-200 px-4 py-2 rounded-full">
               Home Staging
             </Button>
-            <Button href="/blog/tag/neighborhoods" className="bg-indigo-100 text-indigo-800 hover:bg-indigo-200 px-4 py-2 rounded-full">
+            <Button href="/neighborhoods" className="bg-indigo-100 text-indigo-800 hover:bg-indigo-200 px-4 py-2 rounded-full">
               Neighborhoods
             </Button>
-            <Button href="/blog/tag/tips" className="bg-pink-100 text-pink-800 hover:bg-pink-200 px-4 py-2 rounded-full">
+            <Button href="/resources" className="bg-pink-100 text-pink-800 hover:bg-pink-200 px-4 py-2 rounded-full">
               Tips & Advice
             </Button>
           </div>

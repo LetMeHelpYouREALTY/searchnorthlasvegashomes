@@ -171,14 +171,6 @@ export default function SitemapPage() {
                   <Link href="/blog/market-update-2024" className="text-blue-600 hover:text-blue-800 font-medium">Market Update 2024</Link>
                   <p className="text-gray-600 text-sm">Latest market trends and predictions</p>
                 </li>
-                <li>
-                  <Link href="/videos" className="text-blue-600 hover:text-blue-800 font-medium">Videos</Link>
-                  <p className="text-gray-600 text-sm">Educational and informative real estate videos</p>
-                </li>
-                <li>
-                  <Link href="/webinars" className="text-blue-600 hover:text-blue-800 font-medium">Webinars</Link>
-                  <p className="text-gray-600 text-sm">Live and recorded real estate webinars</p>
-                </li>
               </ul>
             </div>
 

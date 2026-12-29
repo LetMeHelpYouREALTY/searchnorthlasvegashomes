@@ -288,10 +288,7 @@ export default function SearchPage() {
                     <span>3 bed • 2 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/1" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/1" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -317,10 +314,7 @@ export default function SearchPage() {
                     <span>2 bed • 2.5 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/2" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/2" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -343,10 +337,7 @@ export default function SearchPage() {
                     <span>4 bed • 3 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/3" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/3" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -369,10 +360,7 @@ export default function SearchPage() {
                     <span>2 bed • 1 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/4" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/4" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -398,10 +386,7 @@ export default function SearchPage() {
                     <span>5 bed • 4 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/5" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/5" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -424,10 +409,7 @@ export default function SearchPage() {
                     <span>3 bed • 2 bath</span>
                   </div>
                   <div className="flex space-x-2">
-                    <Button href="/property/6" className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
-                      View Details
-                    </Button>
-                    <Button href="/valuation/6" intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                    <Button href="/valuation" intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                       Get Valuation
                     </Button>
                   </div>
@@ -438,15 +420,15 @@ export default function SearchPage() {
             {/* Pagination */}
             <div className="flex justify-center mt-8">
               <nav className="flex items-center space-x-2">
-                <Button intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                <Button intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                   Previous
                 </Button>
                 <Button className="px-3 py-2 text-sm bg-blue-600 text-white">1</Button>
-                <Button intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">2</Button>
-                <Button intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">3</Button>
+                <Button intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">2</Button>
+                <Button intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">3</Button>
                 <span className="px-3 py-2 text-sm text-gray-500">...</span>
-                <Button intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">13</Button>
-                <Button intent="secondary" className="px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
+                <Button intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">13</Button>
+                <Button intent="secondary" className="flex-1 px-3 py-2 text-sm border border-gray-300 hover:bg-gray-50">
                   Next
                 </Button>
               </nav>

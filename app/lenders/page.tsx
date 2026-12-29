@@ -49,9 +49,6 @@ export default function LendersPage() {
                 <p>• Competitive rates</p>
               </div>
               <div className="flex flex-col space-y-2">
-                <Button href="/lenders/abc-mortgage" className="bg-blue-600 text-white hover:bg-blue-700">
-                  Learn More
-                </Button>
                 <Button href="/contact" className="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white">
                   Get Quote
                 </Button>
@@ -76,9 +73,6 @@ export default function LendersPage() {
                 <p>• Fast approval process</p>
               </div>
               <div className="flex flex-col space-y-2">
-                <Button href="/lenders/nevada-home-loans" className="bg-green-600 text-white hover:bg-green-700">
-                  Learn More
-                </Button>
                 <Button href="/contact" className="border-2 border-green-600 text-green-600 hover:bg-green-600 hover:text-white">
                   Get Quote
                 </Button>
@@ -103,9 +97,6 @@ export default function LendersPage() {
                 <p>• Low closing costs</p>
               </div>
               <div className="flex flex-col space-y-2">
-                <Button href="/lenders/desert-financial" className="bg-purple-600 text-white hover:bg-purple-700">
-                  Learn More
-                </Button>
                 <Button href="/contact" className="border-2 border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white">
                   Get Quote
                 </Button>

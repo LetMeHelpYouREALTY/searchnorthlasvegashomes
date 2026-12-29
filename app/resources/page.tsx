@@ -199,28 +199,6 @@ export default function ResourcesPage() {
                 Read Blog →
               </Button>
             </div>
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <h3 className="text-lg font-semibold mb-3 text-gray-900">
-                Video Library
-              </h3>
-              <p className="text-gray-600 text-sm mb-4">
-                Educational videos and property tours.
-              </p>
-              <Button href="/videos" className="text-purple-600 hover:text-purple-700 text-sm">
-                Watch Videos →
-              </Button>
-            </div>
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <h3 className="text-lg font-semibold mb-3 text-gray-900">
-                Webinars
-              </h3>
-              <p className="text-gray-600 text-sm mb-4">
-                Live and recorded educational sessions.
-              </p>
-              <Button href="/webinars" className="text-orange-600 hover:text-orange-700 text-sm">
-                Join Webinars →
-              </Button>
-            </div>
           </div>
         </div>
       </section>

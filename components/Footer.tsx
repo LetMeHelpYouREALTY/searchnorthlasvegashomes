@@ -68,8 +68,6 @@ export function Footer() {
               <li><Link href="/guides/first-time-buyer" className="text-gray-300 hover:text-white">First-Time Buyer Guide</Link></li>
               <li><Link href="/reports" className="text-gray-300 hover:text-white">Market Reports</Link></li>
               <li><Link href="/blog" className="text-gray-300 hover:text-white">Blog</Link></li>
-              <li><Link href="/videos" className="text-gray-300 hover:text-white">Videos</Link></li>
-              <li><Link href="/webinars" className="text-gray-300 hover:text-white">Webinars</Link></li>
               <li><Link href="/sitemap.xml" className="text-gray-300 hover:text-white">Sitemap</Link></li>
             </ul>
           </div>

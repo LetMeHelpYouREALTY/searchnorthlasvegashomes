@@ -157,12 +157,6 @@ export function Navigation() {
                   <Link href="/blog" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
                     Blog
                   </Link>
-                  <Link href="/videos" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
-                    Videos
-                  </Link>
-                  <Link href="/webinars" className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
-                    Webinars
-                  </Link>
                 </div>
               )}
             </div>
@@ -326,12 +320,6 @@ export function Navigation() {
                   </Link>
                   <Link href="/blog" className="block px-3 py-2 text-sm text-gray-600 hover:text-blue-600" onClick={closeDropdowns}>
                     Blog
-                  </Link>
-                  <Link href="/videos" className="block px-3 py-2 text-sm text-gray-600 hover:text-blue-600" onClick={closeDropdowns}>
-                    Videos
-                  </Link>
-                  <Link href="/webinars" className="block px-3 py-2 text-sm text-gray-600 hover:text-blue-600" onClick={closeDropdowns}>
-                    Webinars
                   </Link>
                 </div>
               )}
