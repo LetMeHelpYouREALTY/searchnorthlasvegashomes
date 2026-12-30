@@ -160,15 +160,15 @@ export default function VideosPage() {
                 </div>
                 <div className="lg:w-1/2">
                   <div className="flex items-center space-x-2 mb-3">
-                    <span className="text-sm text-green-600 font-medium">Family Home</span>
+                    <span className="text-sm text-green-600 font-medium">Home Tour</span>
                     <span className="text-gray-400">•</span>
                     <span className="text-sm text-gray-500">6:22</span>
                   </div>
                   <h3 className="text-2xl font-semibold mb-4 text-gray-900">
-                    Beautiful 4-Bedroom Family Home in Aliante
+                    Beautiful 4-Bedroom Home in Aliante
                   </h3>
                   <p className="text-gray-600 mb-4">
-                    Tour this spacious 4-bedroom family home featuring an open floor plan, updated kitchen, and large backyard perfect for entertaining and family activities.
+                    Tour this spacious 4-bedroom home featuring an open floor plan, updated kitchen, and large backyard perfect for entertaining.
                   </p>
                   <div className="space-y-2 text-gray-600 mb-6">
                     <p>• 2,800 sq ft of living space</p>

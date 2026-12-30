@@ -3,11 +3,11 @@ import { Button } from "../../../components/Button/Button"
 
 export const metadata: Metadata = {
   title: "Aliante Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-  description: "Comprehensive guide to Aliante neighborhood in North Las Vegas. Median home price: $450K, school ratings 8.5/10, commute times, amenities, and real estate market trends. Expert insights for buyers and sellers.",
+  description: "Comprehensive guide to Aliante neighborhood in North Las Vegas. Median home price: $450K, commute times, amenities, and real estate market trends. Expert insights for buyers and sellers.",
   keywords: "Aliante neighborhood, North Las Vegas homes, Aliante real estate, median home price $450K, Aliante schools, commute times, market trends, buyer guide, seller guide",
   openGraph: {
     title: "Aliante Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-    description: "Comprehensive guide to Aliante neighborhood in North Las Vegas. Median home price: $450K, school ratings 8.5/10, commute times, amenities, and real estate market trends.",
+    description: "Comprehensive guide to Aliante neighborhood in North Las Vegas. Median home price: $450K, commute times, amenities, and real estate market trends.",
     url: "https://searchnorthlasvegashomes.com/neighborhoods/aliante",
   },
 }
@@ -22,7 +22,7 @@ export default function AliantePage() {
             Aliante Neighborhood Guide
           </h1>
           <p className="text-xl text-center max-w-3xl mx-auto">
-            Complete guide to Aliante, North Las Vegas: Median home price $450K, 8.5/10 school rating, 25-minute commute to downtown, master-planned community
+            Complete guide to Aliante, North Las Vegas: Median home price $450K, 25-minute commute to downtown, master-planned community
           </p>
         </div>
       </section>
@@ -45,9 +45,9 @@ export default function AliantePage() {
               <div className="text-sm text-gray-500">Built 2000-2010</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">8.5/10</div>
-              <div className="text-gray-600">School Rating</div>
-              <div className="text-sm text-gray-500">Clark County District</div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">CCSD</div>
+              <div className="text-gray-600">Public Schools</div>
+              <div className="text-sm text-gray-500">Check zoning with CCSD</div>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold text-blue-600 mb-2">25 min</div>
@@ -70,7 +70,7 @@ export default function AliantePage() {
                 Aliante is a master-planned community located in North Las Vegas, Nevada, offering a perfect blend of suburban tranquility and urban convenience. This well-designed neighborhood features modern architecture, tree-lined streets, and a strong sense of community.
               </p>
               <p className="text-lg text-gray-700 mb-6">
-                Built between 2000-2010, Aliante has grown into one of North Las Vegas's most desirable neighborhoods, attracting families, professionals, and retirees who appreciate the area's amenities, schools, and quality of life.
+                Built between 2000-2010, Aliante has grown into one of North Las Vegas's most desirable neighborhoods, attracting buyers who appreciate the area's amenities, schools, and quality of life.
               </p>
               
               <h3 className="text-2xl font-semibold mt-8 mb-4">Key Neighborhood Facts</h3>
@@ -157,13 +157,13 @@ export default function AliantePage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Aliante Elementary School</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 8.2/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 18:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.5 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Cox Elementary School</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 7.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 19:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.2 miles</div>
                 </li>
@@ -176,13 +176,13 @@ export default function AliantePage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Aliante Middle School</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 8.0/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 20:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.8 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Canyon Springs Middle</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 7.5/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.1 miles</div>
                 </li>
@@ -195,13 +195,13 @@ export default function AliantePage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Canyon Springs High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 7.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 22:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.3 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Legacy High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 8.1/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 3.5 miles</div>
                 </li>
@@ -213,7 +213,7 @@ export default function AliantePage() {
             <h3 className="text-xl font-semibold mb-4">School District Information</h3>
             <ul className="space-y-2 text-gray-700">
               <li>• <strong>District:</strong> Clark County School District (CCSD)</li>
-              <li>• <strong>Overall District Rating:</strong> 7.5/10</li>
+              <li>• <strong>Zoning:</strong> Check zoning for any address with CCSD</li>
               <li>• <strong>Special Programs:</strong> Gifted & Talented, ESL, Special Education</li>
               <li>• <strong>Extracurricular:</strong> Sports, music, arts, clubs</li>
               <li>• <strong>College Readiness:</strong> 65% of graduates attend college</li>
@@ -377,7 +377,7 @@ export default function AliantePage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">How are the schools in Aliante?</h3>
-              <p className="text-gray-700">Aliante has nearby public schools with an average rating of 8.5/10. Aliante Elementary (8.2/10), Aliante Middle School (8.0/10), and Legacy High School (8.1/10) are all highly rated within the Clark County School District.</p>
+              <p className="text-gray-700">Aliante is served by Clark County School District schools including Aliante Elementary, Aliante Middle School, and Legacy High School. Check zoning for any address with CCSD.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -402,7 +402,7 @@ export default function AliantePage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Where can I see crime data for Aliante?</h3>
-              <p className="text-gray-700">North Las Vegas Police publish crime data for Aliante online. The neighborhood has a 95% owner-occupancy rate.</p>
+              <p className="text-gray-700">Crime data is public. See the police department's crime map.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -423,11 +423,6 @@ export default function AliantePage() {
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">What shopping and dining options are available?</h3>
               <p className="text-gray-700">Aliante offers Aliante Marketplace with major retailers, Aliante Casino + Hotel with restaurants, and numerous local dining options. The neighborhood is also close to Centennial Hills shopping centers and the Las Vegas Premium Outlets (20 minutes away).</p>
-            </div>
-            
-            <div className="bg-gray-50 rounded-lg p-6">
-              <h3 className="text-xl font-semibold mb-3">What is the demographic makeup of Aliante?</h3>
-              <p className="text-gray-700">Aliante has a diverse population with a median age of 38. The neighborhood attracts families, professionals, and retirees. The area has a strong sense of community with 95% owner-occupancy rate and active neighborhood associations.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">

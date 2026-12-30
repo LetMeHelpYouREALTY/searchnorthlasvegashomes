@@ -87,7 +87,7 @@ export default function MarketUpdate2024Page() {
               <ul className="space-y-3 text-gray-700 mb-8">
                 <li><strong>Skye Canyon:</strong> $450,000 - $650,000 (Newer homes, premium amenities)</li>
                 <li><strong>Centennial Hills:</strong> $380,000 - $550,000 (Older community, nearby schools)</li>
-                <li><strong>Aliante:</strong> $350,000 - $500,000 (Established)</li>
+                <li><strong>Aliante:</strong> $350,000 - $500,000 (built 2000-2010)</li>
                 <li><strong>Sunrise Manor:</strong> $320,000 - $450,000 (Affordable, good value)</li>
                 <li><strong>Winchester:</strong> $380,000 - $520,000 (Central location, convenience)</li>
               </ul>

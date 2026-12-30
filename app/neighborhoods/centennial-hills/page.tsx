@@ -3,11 +3,11 @@ import { Button } from "../../../components/Button/Button"
 
 export const metadata: Metadata = {
   title: "Centennial Hills Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-  description: "Comprehensive guide to Centennial Hills neighborhood in North Las Vegas. Median home price: $420K, school ratings 9/10, mountain views, commute times, and real estate market trends. Expert insights for buyers and sellers.",
-  keywords: "Centennial Hills neighborhood, North Las Vegas homes, Centennial Hills real estate, median home price $420K, mountain views, school ratings, commute times, market trends, buyer guide, seller guide",
+  description: "Comprehensive guide to Centennial Hills neighborhood in North Las Vegas. Median home price: $420K, mountain views, commute times, and real estate market trends. Expert insights for buyers and sellers.",
+  keywords: "Centennial Hills neighborhood, North Las Vegas homes, Centennial Hills real estate, median home price $420K, mountain views, commute times, market trends, buyer guide, seller guide",
   openGraph: {
     title: "Centennial Hills Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-    description: "Comprehensive guide to Centennial Hills neighborhood in North Las Vegas. Median home price: $420K, school ratings 9/10, mountain views, commute times, and real estate market trends.",
+    description: "Comprehensive guide to Centennial Hills neighborhood in North Las Vegas. Median home price: $420K, mountain views, commute times, and real estate market trends.",
     url: "https://searchnorthlasvegashomes.com/neighborhoods/centennial-hills",
   },
 }
@@ -22,7 +22,7 @@ export default function CentennialHillsNeighborhoodPage() {
             Centennial Hills Neighborhood Guide
           </h1>
           <p className="text-xl text-center max-w-3xl mx-auto">
-            Complete guide to Centennial Hills, North Las Vegas: Median home price $420K, 9/10 school rating, stunning mountain views, 30-minute commute to downtown, community
+            Complete guide to Centennial Hills, North Las Vegas: Median home price $420K, stunning mountain views, 30-minute commute to downtown, community
           </p>
         </div>
       </section>
@@ -70,7 +70,7 @@ export default function CentennialHillsNeighborhoodPage() {
                 Centennial Hills is a picturesque neighborhood nestled against the Spring Mountains in the northwestern part of North Las Vegas. Known for its parks and community amenities, nearby schools, and breathtaking mountain views, this community offers residents a perfect balance of suburban tranquility and modern convenience.
               </p>
               <p className="text-gray-600 mb-6">
-                Developed primarily in the 1990s and 2000s, Centennial Hills has become one of the most sought-after areas in North Las Vegas, attracting families, professionals, and outdoor enthusiasts who appreciate the area's natural beauty and strong sense of community.
+                Developed primarily in the 1990s and 2000s, Centennial Hills has become one of the most sought-after areas in North Las Vegas, attracting buyers and outdoor enthusiasts who appreciate the area's natural beauty and strong sense of community.
               </p>
               
               <h3 className="text-2xl font-semibold mt-8 mb-4">Key Neighborhood Facts</h3>
@@ -238,17 +238,10 @@ export default function CentennialHillsNeighborhoodPage() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
               </div>
-              <h3 className="text-xl font-semibold mb-3 text-gray-900">Safety & Security</h3>
+              <h3 className="text-xl font-semibold mb-3 text-gray-900">Public Crime Data</h3>
               <p className="text-gray-600 mb-4">
-                A community with neighborhood watch programs and well-maintained streets.
+                Crime data is public. See the police department's crime map.
               </p>
-              <ul className="space-y-1 text-sm text-gray-600">
-                <li>• <strong>Crime data</strong> - LVMPD publishes an online crime map</li>
-                <li>• <strong>Active neighborhood watch</strong> - Community patrols</li>
-                <li>• <strong>Well-lit streets and sidewalks</strong> - LED lighting</li>
-                <li>• <strong>Community safety programs</strong> - Emergency preparedness</li>
-                <li>• <strong>Police substation</strong> - Local law enforcement</li>
-              </ul>
             </div>
 
             <div className="bg-gray-50 rounded-lg p-6">
@@ -287,14 +280,14 @@ export default function CentennialHillsNeighborhoodPage() {
               <div className="space-y-4">
                 <div>
                   <div className="font-medium text-gray-900">Centennial Hills Elementary</div>
-                  <div className="text-sm text-gray-600">Grades K-5 • Rating: 9/10</div>
+                  <div className="text-sm text-gray-600">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 17:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.3 miles</div>
                   <div className="text-sm text-gray-500">Strong academic programs and community involvement</div>
                 </div>
                 <div>
                   <div className="font-medium text-gray-900">Hayden Elementary School</div>
-                  <div className="text-sm text-gray-600">Grades K-5 • Rating: 8/10</div>
+                  <div className="text-sm text-gray-600">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 18:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.5 miles</div>
                   <div className="text-sm text-gray-500">Focus on technology and innovation</div>
@@ -307,14 +300,14 @@ export default function CentennialHillsNeighborhoodPage() {
               <div className="space-y-4">
                 <div>
                   <div className="font-medium text-gray-900">Centennial Hills Middle School</div>
-                  <div className="text-sm text-gray-600">Grades 6-8 • Rating: 8/10</div>
+                  <div className="text-sm text-gray-600">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 19:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.8 miles</div>
                   <div className="text-sm text-gray-500">Comprehensive academic and athletic programs</div>
                 </div>
                 <div>
                   <div className="font-medium text-gray-900">Sawyer Middle School</div>
-                  <div className="text-sm text-gray-600">Grades 6-8 • Rating: 7/10</div>
+                  <div className="text-sm text-gray-600">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 20:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.2 miles</div>
                   <div className="text-sm text-gray-500">Strong arts and music programs</div>
@@ -327,14 +320,14 @@ export default function CentennialHillsNeighborhoodPage() {
               <div className="space-y-4">
                 <div>
                   <div className="font-medium text-gray-900">Centennial High School</div>
-                  <div className="text-sm text-gray-600">Grades 9-12 • Rating: 8/10</div>
+                  <div className="text-sm text-gray-600">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.2 miles</div>
                   <div className="text-sm text-gray-500">Advanced placement and career technical programs</div>
                 </div>
                 <div>
                   <div className="font-medium text-gray-900">Shadow Ridge High School</div>
-                  <div className="text-sm text-gray-600">Grades 9-12 • Rating: 8/10</div>
+                  <div className="text-sm text-gray-600">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 22:1</div>
                   <div className="text-sm text-gray-500">Distance: 3.1 miles</div>
                   <div className="text-sm text-gray-500">Comprehensive academic and athletic offerings</div>
@@ -348,7 +341,7 @@ export default function CentennialHillsNeighborhoodPage() {
               <h3 className="text-xl font-semibold mb-4">School District Information</h3>
               <ul className="space-y-2 text-gray-700">
                 <li>• <strong>District:</strong> Clark County School District (CCSD)</li>
-                <li>• <strong>Overall District Rating:</strong> 7.5/10</li>
+                <li>• <strong>Zoning:</strong> Check zoning for any address with CCSD</li>
                 <li>• <strong>Special Programs:</strong> Gifted & Talented, ESL, Special Education</li>
                 <li>• <strong>Extracurricular:</strong> Sports, music, arts, clubs</li>
                 <li>• <strong>College Readiness:</strong> 70% of graduates attend college</li>
@@ -487,10 +480,6 @@ export default function CentennialHillsNeighborhoodPage() {
                 </div>
                 <div className="flex items-center space-x-3">
                   <div className="w-2 h-2 bg-green-600 rounded-full"></div>
-                  <span className="text-gray-700">Public crime maps online</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-green-600 rounded-full"></div>
                   <span className="text-gray-700">Peaceful suburban lifestyle</span>
                 </div>
               </div>
@@ -589,7 +578,7 @@ export default function CentennialHillsNeighborhoodPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">How are the schools in Centennial Hills?</h3>
-              <p className="text-gray-700">Centennial Hills has nearby public schools with an average rating of 9/10. Centennial Hills Elementary (9/10), Centennial Hills Middle School (8/10), and Centennial High School (8/10) are all highly rated within the Clark County School District.</p>
+              <p className="text-gray-700">Centennial Hills is served by Clark County School District schools including Centennial Hills Elementary, Centennial Hills Middle School, and Centennial High School. Check zoning for any address with CCSD.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -614,7 +603,7 @@ export default function CentennialHillsNeighborhoodPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Where can I see crime data for Centennial Hills?</h3>
-              <p className="text-gray-700">LVMPD publishes crime data for Centennial Hills at opendata-lvmpd.hub.arcgis.com. The neighborhood has a 92% owner-occupancy rate and active neighborhood watch programs.</p>
+              <p className="text-gray-700">Crime data is public. See the police department's crime map.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -637,7 +626,7 @@ export default function CentennialHillsNeighborhoodPage() {
             Ready to Find Your Home in Centennial Hills?
           </h2>
           <p className="text-xl mb-8">
-            Explore available properties in this beautiful North Las Vegas neighborhood and discover why families love the mountain views and peaceful atmosphere of Centennial Hills. Get current market data and expert guidance.
+            Explore available properties in this beautiful North Las Vegas neighborhood and discover the mountain views and parks of Centennial Hills. Get current market data and expert guidance.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/search" className="bg-white text-green-600 hover:bg-gray-100 px-8 py-3">

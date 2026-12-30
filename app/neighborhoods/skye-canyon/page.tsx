@@ -3,11 +3,11 @@ import { Button } from "../../../components/Button/Button"
 
 export const metadata: Metadata = {
   title: "Skye Canyon Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-  description: "Comprehensive guide to Skye Canyon neighborhood in North Las Vegas. Median home price: $500K, school ratings 9.0/10, sustainable design, outdoor recreation, and real estate market trends. Expert insights for buyers and sellers.",
-  keywords: "Skye Canyon neighborhood, North Las Vegas homes, Skye Canyon real estate, median home price $500K, sustainable design, outdoor recreation, school ratings, market trends, buyer guide, seller guide",
+  description: "Comprehensive guide to Skye Canyon neighborhood in North Las Vegas. Median home price: $500K, sustainable design, outdoor recreation, and real estate market trends. Expert insights for buyers and sellers.",
+  keywords: "Skye Canyon neighborhood, North Las Vegas homes, Skye Canyon real estate, median home price $500K, sustainable design, outdoor recreation, market trends, buyer guide, seller guide",
   openGraph: {
     title: "Skye Canyon Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-    description: "Comprehensive guide to Skye Canyon neighborhood in North Las Vegas. Median home price: $500K, school ratings 9.0/10, sustainable design, outdoor recreation, and real estate market trends.",
+    description: "Comprehensive guide to Skye Canyon neighborhood in North Las Vegas. Median home price: $500K, sustainable design, outdoor recreation, and real estate market trends.",
     url: "https://searchnorthlasvegashomes.com/neighborhoods/skye-canyon",
   },
 }
@@ -22,7 +22,7 @@ export default function SkyeCanyonPage() {
             Skye Canyon Neighborhood Guide
           </h1>
           <p className="text-xl text-center max-w-3xl mx-auto">
-            Complete guide to Skye Canyon, North Las Vegas: Median home price $500K, 9.0/10 school rating, sustainable design, 50+ miles of trails, 35-minute commute to downtown, modern master-planned community
+            Complete guide to Skye Canyon, North Las Vegas: Median home price $500K, sustainable design, 50+ miles of trails, 35-minute commute to downtown, modern master-planned community
           </p>
         </div>
       </section>
@@ -45,9 +45,9 @@ export default function SkyeCanyonPage() {
               <div className="text-sm text-gray-500">Built 2015-present</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-green-600 mb-2">9.0/10</div>
-              <div className="text-gray-600">School Rating</div>
-              <div className="text-sm text-gray-500">Clark County District</div>
+              <div className="text-3xl font-bold text-green-600 mb-2">CCSD</div>
+              <div className="text-gray-600">Public Schools</div>
+              <div className="text-sm text-gray-500">Check zoning with CCSD</div>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold text-green-600 mb-2">35 min</div>
@@ -70,7 +70,7 @@ export default function SkyeCanyonPage() {
                 Skye Canyon is a contemporary master-planned community that emphasizes outdoor living, sustainability, and modern design. Built with a focus on preserving the natural desert landscape, this neighborhood offers residents a unique blend of urban convenience and outdoor adventure.
               </p>
               <p className="text-lg text-gray-700 mb-6">
-                The community features energy-efficient homes, extensive trail systems, and a commitment to environmental stewardship, making it an ideal choice for families who value both comfort and outdoor recreation.
+                The community features energy-efficient homes, extensive trail systems, and a commitment to environmental stewardship, with trails and outdoor recreation close to home.
               </p>
               
               <h3 className="text-2xl font-semibold mt-8 mb-4">Key Neighborhood Facts</h3>
@@ -165,13 +165,13 @@ export default function SkyeCanyonPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Skye Canyon Elementary School</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 9.2/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 16:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.4 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Canyon Springs Elementary</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 8.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 17:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.8 miles</div>
                 </li>
@@ -184,13 +184,13 @@ export default function SkyeCanyonPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Skye Canyon Middle School</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 9.0/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 18:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.6 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Canyon Springs Middle</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 8.5/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 19:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.3 miles</div>
                 </li>
@@ -203,13 +203,13 @@ export default function SkyeCanyonPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Canyon Springs High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 8.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 20:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.5 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Legacy High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 8.9/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 4.2 miles</div>
                 </li>
@@ -221,7 +221,7 @@ export default function SkyeCanyonPage() {
             <h3 className="text-xl font-semibold mb-4">School District Information</h3>
             <ul className="space-y-2 text-gray-700">
               <li>• <strong>District:</strong> Clark County School District (CCSD)</li>
-              <li>• <strong>Overall District Rating:</strong> 7.5/10</li>
+              <li>• <strong>Zoning:</strong> Check zoning for any address with CCSD</li>
               <li>• <strong>Special Programs:</strong> Gifted & Talented, ESL, Special Education</li>
               <li>• <strong>Extracurricular:</strong> Sports, music, arts, clubs</li>
               <li>• <strong>College Readiness:</strong> 75% of graduates attend college</li>
@@ -248,7 +248,7 @@ export default function SkyeCanyonPage() {
                   Skye Canyon's real estate market has experienced strong growth since its development, with home values appreciating significantly at an average of 15% annually. The neighborhood's focus on sustainability and outdoor recreation has attracted buyers seeking a modern, environmentally conscious lifestyle.
                 </p>
                 <p>
-                  Properties in Skye Canyon are highly sought after, with homes typically selling quickly and often above asking price. The community's amenities and school ratings make it particularly attractive to families.
+                  Properties in Skye Canyon are highly sought after, with homes typically selling quickly and often above asking price.
                 </p>
                 
                 <h4 className="text-lg font-semibold mt-6 mb-3">Market Statistics</h4>
@@ -381,7 +381,7 @@ export default function SkyeCanyonPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">How are the schools in Skye Canyon?</h3>
-              <p className="text-gray-700">Skye Canyon has nearby public schools with an average rating of 9.0/10. Skye Canyon Elementary (9.2/10), Skye Canyon Middle School (9.0/10), and Canyon Springs High School (8.8/10) are all highly rated within the Clark County School District.</p>
+              <p className="text-gray-700">Skye Canyon is served by Clark County School District schools including Skye Canyon Elementary, Skye Canyon Middle School, and Canyon Springs High School. Check zoning for any address with CCSD.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -406,7 +406,7 @@ export default function SkyeCanyonPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Where can I see crime data for Skye Canyon?</h3>
-              <p className="text-gray-700">LVMPD publishes crime data for Skye Canyon at opendata-lvmpd.hub.arcgis.com. The neighborhood has a 98% owner-occupancy rate.</p>
+              <p className="text-gray-700">Crime data is public. See the police department's crime map.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">

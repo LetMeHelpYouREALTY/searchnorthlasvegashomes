@@ -189,7 +189,6 @@ export default function ReportsPage() {
                 <p>• Median home price: $380,000</p>
                 <p>• Average days on market: 42</p>
                 <p>• Annual appreciation: 10%</p>
-                <p>• School ratings: 8/10</p>
               </div>
               <Button href="/neighborhoods/aliante" className="w-full bg-blue-600 text-white hover:bg-blue-700">
                 View Report

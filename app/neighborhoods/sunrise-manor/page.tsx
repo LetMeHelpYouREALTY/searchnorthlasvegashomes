@@ -3,11 +3,11 @@ import { Button } from "../../../components/Button/Button"
 
 export const metadata: Metadata = {
   title: "Sunrise Manor Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-  description: "Comprehensive guide to Sunrise Manor neighborhood in North Las Vegas. Median home price: $380K, school ratings 7.8/10, community, commute times, and real estate market trends. Expert insights for buyers and sellers.",
-  keywords: "Sunrise Manor neighborhood, North Las Vegas homes, Sunrise Manor real estate, median home price $380K, school ratings, commute times, market trends, buyer guide, seller guide",
+  description: "Comprehensive guide to Sunrise Manor neighborhood in North Las Vegas. Median home price: $380K, community, commute times, and real estate market trends. Expert insights for buyers and sellers.",
+  keywords: "Sunrise Manor neighborhood, North Las Vegas homes, Sunrise Manor real estate, median home price $380K, commute times, market trends, buyer guide, seller guide",
   openGraph: {
     title: "Sunrise Manor Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-    description: "Comprehensive guide to Sunrise Manor neighborhood in North Las Vegas. Median home price: $380K, school ratings 7.8/10, community, commute times, and real estate market trends.",
+    description: "Comprehensive guide to Sunrise Manor neighborhood in North Las Vegas. Median home price: $380K, community, commute times, and real estate market trends.",
     url: "https://searchnorthlasvegashomes.com/neighborhoods/sunrise-manor",
   },
 }
@@ -22,7 +22,7 @@ export default function SunriseManorPage() {
             Sunrise Manor Neighborhood Guide
           </h1>
           <p className="text-xl text-center max-w-3xl mx-auto">
-            Complete guide to Sunrise Manor, North Las Vegas: Median home price $380K, 7.8/10 school rating, community, 20-minute commute to downtown, neighborhood with great value
+            Complete guide to Sunrise Manor, North Las Vegas: Median home price $380K, community, 20-minute commute to downtown, neighborhood with great value
           </p>
         </div>
       </section>
@@ -45,9 +45,9 @@ export default function SunriseManorPage() {
               <div className="text-sm text-gray-500">Built 1980-2000</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-orange-600 mb-2">7.8/10</div>
-              <div className="text-gray-600">School Rating</div>
-              <div className="text-sm text-gray-500">Clark County District</div>
+              <div className="text-3xl font-bold text-orange-600 mb-2">CCSD</div>
+              <div className="text-gray-600">Public Schools</div>
+              <div className="text-sm text-gray-500">Check zoning with CCSD</div>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold text-orange-600 mb-2">20 min</div>
@@ -67,10 +67,10 @@ export default function SunriseManorPage() {
             </h2>
             <div className="prose prose-lg mx-auto">
               <p className="text-lg text-gray-700 mb-6">
-                Sunrise Manor is an established, neighborhood located in the eastern part of North Las Vegas. Known for its affordable housing, nearby public schools, and convenient location, this community offers residents a great value proposition in the Las Vegas metropolitan area.
+                Sunrise Manor is a neighborhood located in the eastern part of North Las Vegas. Known for its affordable housing, nearby public schools, and convenient location, this community offers residents a great value proposition in the Las Vegas metropolitan area.
               </p>
               <p className="text-lg text-gray-700 mb-6">
-                Built primarily between 1980-2000, Sunrise Manor has matured into a stable, well-maintained neighborhood that attracts families, first-time homebuyers, and investors looking for affordable real estate opportunities in a growing market.
+                Built primarily between 1980-2000, Sunrise Manor has matured into a stable, well-maintained neighborhood that attracts first-time homebuyers and investors looking for affordable real estate opportunities in a growing market.
               </p>
               
               <h3 className="text-2xl font-semibold mt-8 mb-4">Key Neighborhood Facts</h3>
@@ -161,13 +161,13 @@ export default function SunriseManorPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Sunrise Manor Elementary</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 7.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 19:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.6 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">East Career Academy</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 7.5/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 20:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.3 miles</div>
                 </li>
@@ -180,13 +180,13 @@ export default function SunriseManorPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Sunrise Manor Middle School</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 7.6/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.9 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">East Career Academy Middle</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 7.3/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 22:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.5 miles</div>
                 </li>
@@ -199,13 +199,13 @@ export default function SunriseManorPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">East Career Academy High</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 7.9/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 23:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.7 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Canyon Springs High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 7.8/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 22:1</div>
                   <div className="text-sm text-gray-500">Distance: 3.2 miles</div>
                 </li>
@@ -217,7 +217,7 @@ export default function SunriseManorPage() {
             <h3 className="text-xl font-semibold mb-4">School District Information</h3>
             <ul className="space-y-2 text-gray-700">
               <li>• <strong>District:</strong> Clark County School District (CCSD)</li>
-              <li>• <strong>Overall District Rating:</strong> 7.5/10</li>
+              <li>• <strong>Zoning:</strong> Check zoning for any address with CCSD</li>
               <li>• <strong>Special Programs:</strong> Gifted & Talented, ESL, Special Education</li>
               <li>• <strong>Extracurricular:</strong> Sports, music, arts, clubs</li>
               <li>• <strong>College Readiness:</strong> 60% of graduates attend college</li>
@@ -382,7 +382,7 @@ export default function SunriseManorPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">How are the schools in Sunrise Manor?</h3>
-              <p className="text-gray-700">Sunrise Manor has nearby public schools with an average rating of 7.8/10. Sunrise Manor Elementary (7.8/10), Sunrise Manor Middle School (7.6/10), and East Career Academy High (7.9/10) provide quality education within the Clark County School District.</p>
+              <p className="text-gray-700">Sunrise Manor is served by Clark County School District schools including Sunrise Manor Elementary, Sunrise Manor Middle School, and East Career Academy High. Check zoning for any address with CCSD.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -402,12 +402,12 @@ export default function SunriseManorPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Is Sunrise Manor a good investment for real estate?</h3>
-              <p className="text-gray-700">Yes, Sunrise Manor offers good investment potential with 6.5% annual appreciation and affordable entry prices. The neighborhood's established nature and atmosphere make it attractive for both owner-occupants and investors.</p>
+              <p className="text-gray-700">Yes, Sunrise Manor offers good investment potential with 6.5% annual appreciation and affordable entry prices. The neighborhood's mature landscaping makes it attractive for both owner-occupants and investors.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Where can I see crime data for Sunrise Manor?</h3>
-              <p className="text-gray-700">LVMPD publishes crime data for Sunrise Manor at opendata-lvmpd.hub.arcgis.com. The neighborhood has an 88% owner-occupancy rate.</p>
+              <p className="text-gray-700">Crime data is public. See the police department's crime map.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -433,11 +433,6 @@ export default function SunriseManorPage() {
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">What shopping options are available in Sunrise Manor?</h3>
               <p className="text-gray-700">Sunrise Manor Shopping Center offers local retail options, while nearby areas feature major retailers including Walmart and Home Depot. The area includes 15+ restaurants, grocery stores (Smith's, Albertsons), medical facilities, and financial services.</p>
-            </div>
-            
-            <div className="bg-gray-50 rounded-lg p-6">
-              <h3 className="text-xl font-semibold mb-3">What is the demographic makeup of Sunrise Manor?</h3>
-              <p className="text-gray-700">Sunrise Manor has a median age of 42 with household sizes averaging 2.6 people. The median household income is $68,000, with 58% of residents having some college education or higher. The population density is 2,800 people per square mile.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">

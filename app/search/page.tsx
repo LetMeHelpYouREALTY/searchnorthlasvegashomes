@@ -329,7 +329,7 @@ export default function SearchPage() {
                   </div>
                 </div>
                 <div className="p-4">
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">Spacious Family Home</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">4-Bedroom Home</h3>
                   <p className="text-2xl font-bold text-blue-600 mb-2">$575,000</p>
                   <p className="text-gray-600 text-sm mb-3">9012 Pine St, North Las Vegas, NV 89032</p>
                   <div className="flex justify-between text-sm text-gray-500 mb-4">

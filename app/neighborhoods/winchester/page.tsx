@@ -3,11 +3,11 @@ import { Button } from "../../../components/Button/Button"
 
 export const metadata: Metadata = {
   title: "Winchester Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-  description: "Comprehensive guide to Winchester neighborhood in North Las Vegas. Median home price: $410K, school ratings 8.2/10, convenient location, commute times, and real estate market trends. Expert insights for buyers and sellers.",
-  keywords: "Winchester neighborhood, North Las Vegas homes, Winchester real estate, median home price $410K, convenient location, school ratings, commute times, market trends, buyer guide, seller guide",
+  description: "Comprehensive guide to Winchester neighborhood in North Las Vegas. Median home price: $410K, convenient location, commute times, and real estate market trends. Expert insights for buyers and sellers.",
+  keywords: "Winchester neighborhood, North Las Vegas homes, Winchester real estate, median home price $410K, convenient location, commute times, market trends, buyer guide, seller guide",
   openGraph: {
     title: "Winchester Neighborhood | North Las Vegas Real Estate Guide & Market Data",
-    description: "Comprehensive guide to Winchester neighborhood in North Las Vegas. Median home price: $410K, school ratings 8.2/10, convenient location, commute times, and real estate market trends.",
+    description: "Comprehensive guide to Winchester neighborhood in North Las Vegas. Median home price: $410K, convenient location, commute times, and real estate market trends.",
     url: "https://searchnorthlasvegashomes.com/neighborhoods/winchester",
   },
 }
@@ -22,7 +22,7 @@ export default function WinchesterPage() {
             Winchester Neighborhood Guide
           </h1>
           <p className="text-xl text-center max-w-3xl mx-auto">
-            Complete guide to Winchester, North Las Vegas: Median home price $410K, 8.2/10 school rating, convenient central location, 18-minute commute to downtown, community with great accessibility
+            Complete guide to Winchester, North Las Vegas: Median home price $410K, convenient central location, 18-minute commute to downtown, community with great accessibility
           </p>
         </div>
       </section>
@@ -45,9 +45,9 @@ export default function WinchesterPage() {
               <div className="text-sm text-gray-500">Built 1990-2010</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl font-bold text-purple-600 mb-2">8.2/10</div>
-              <div className="text-gray-600">School Rating</div>
-              <div className="text-sm text-gray-500">Clark County District</div>
+              <div className="text-3xl font-bold text-purple-600 mb-2">CCSD</div>
+              <div className="text-gray-600">Public Schools</div>
+              <div className="text-sm text-gray-500">Check zoning with CCSD</div>
             </div>
             <div className="text-center">
               <div className="text-3xl font-bold text-purple-600 mb-2">18 min</div>
@@ -67,10 +67,10 @@ export default function WinchesterPage() {
             </h2>
             <div className="prose prose-lg mx-auto">
               <p className="text-lg text-gray-700 mb-6">
-                Winchester is a well-established, centrally located neighborhood in North Las Vegas that offers residents excellent accessibility to major destinations throughout the Las Vegas metropolitan area. Known for its convenient location, nearby schools, and parks and community amenities, this community provides an ideal balance of suburban living and urban convenience.
+                Winchester is a centrally located neighborhood in North Las Vegas that offers residents excellent accessibility to major destinations throughout the Las Vegas metropolitan area. Known for its convenient location, nearby schools, and parks and community amenities, this community provides an ideal balance of suburban living and urban convenience.
               </p>
               <p className="text-lg text-gray-700 mb-6">
-                Built primarily between 1990-2010, Winchester has developed into a mature, stable neighborhood that attracts families, professionals, and commuters who appreciate its central location and easy access to employment centers, shopping, and entertainment.
+                Built primarily between 1990-2010, Winchester has developed into a mature, stable neighborhood that attracts professionals and commuters who appreciate its central location and easy access to employment centers, shopping, and entertainment.
               </p>
               
               <h3 className="text-2xl font-semibold mt-8 mb-4">Key Neighborhood Facts</h3>
@@ -161,13 +161,13 @@ export default function WinchesterPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Winchester Elementary School</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 8.2/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 18:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.4 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Centennial Elementary</div>
-                  <div className="text-sm text-gray-500">Grades K-5 • 8.0/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades K-5</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 19:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.1 miles</div>
                 </li>
@@ -180,13 +180,13 @@ export default function WinchesterPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Winchester Middle School</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 8.1/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 20:1</div>
                   <div className="text-sm text-gray-500">Distance: 0.7 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Centennial Middle School</div>
-                  <div className="text-sm text-gray-500">Grades 6-8 • 7.9/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 6-8</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 1.8 miles</div>
                 </li>
@@ -199,13 +199,13 @@ export default function WinchesterPage() {
               <ul className="space-y-3 text-gray-700">
                 <li>
                   <div className="font-medium">Centennial High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 8.1/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 21:1</div>
                   <div className="text-sm text-gray-500">Distance: 2.1 miles</div>
                 </li>
                 <li>
                   <div className="font-medium">Legacy High School</div>
-                  <div className="text-sm text-gray-500">Grades 9-12 • 8.0/10 Rating</div>
+                  <div className="text-sm text-gray-500">Grades 9-12</div>
                   <div className="text-sm text-gray-500">Student-teacher ratio: 22:1</div>
                   <div className="text-sm text-gray-500">Distance: 3.5 miles</div>
                 </li>
@@ -217,7 +217,7 @@ export default function WinchesterPage() {
             <h3 className="text-xl font-semibold mb-4">School District Information</h3>
             <ul className="space-y-2 text-gray-700">
               <li>• <strong>District:</strong> Clark County School District (CCSD)</li>
-              <li>• <strong>Overall District Rating:</strong> 7.5/10</li>
+              <li>• <strong>Zoning:</strong> Check zoning for any address with CCSD</li>
               <li>• <strong>Special Programs:</strong> Gifted & Talented, ESL, Special Education</li>
               <li>• <strong>Extracurricular:</strong> Sports, music, arts, clubs</li>
               <li>• <strong>College Readiness:</strong> 68% of graduates attend college</li>
@@ -382,7 +382,7 @@ export default function WinchesterPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">How are the schools in Winchester?</h3>
-              <p className="text-gray-700">Winchester has nearby public schools with an average rating of 8.2/10. Winchester Elementary (8.2/10), Winchester Middle School (8.1/10), and Centennial High School (8.1/10) provide quality education within the Clark County School District.</p>
+              <p className="text-gray-700">Winchester is served by Clark County School District schools including Winchester Elementary, Winchester Middle School, and Centennial High School. Check zoning for any address with CCSD.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -407,7 +407,7 @@ export default function WinchesterPage() {
             
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">Where can I see crime data for Winchester?</h3>
-              <p className="text-gray-700">LVMPD publishes crime data for Winchester at opendata-lvmpd.hub.arcgis.com. The neighborhood has a 91% owner-occupancy rate.</p>
+              <p className="text-gray-700">Crime data is public. See the police department's crime map.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">
@@ -433,11 +433,6 @@ export default function WinchesterPage() {
             <div className="bg-gray-50 rounded-lg p-6">
               <h3 className="text-xl font-semibold mb-3">What shopping options are available in Winchester?</h3>
               <p className="text-gray-700">Winchester Town Center offers major retailers including Target, Home Depot, and Best Buy. The area features 25+ restaurants, grocery stores (Smith's, Albertsons, Trader Joe's), medical facilities, and financial services, all within convenient walking or driving distance.</p>
-            </div>
-            
-            <div className="bg-gray-50 rounded-lg p-6">
-              <h3 className="text-xl font-semibold mb-3">What is the demographic makeup of Winchester?</h3>
-              <p className="text-gray-700">Winchester has a median age of 38 with household sizes averaging 2.8 people. The median household income is $72,000, with 65% of residents having some college education or higher. The population density is 3,200 people per square mile.</p>
             </div>
             
             <div className="bg-gray-50 rounded-lg p-6">

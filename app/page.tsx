@@ -288,7 +288,7 @@ export default function HomePage() {
             <div className="bg-gray-50 p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-3 text-red-600">"I don't know the neighborhoods"</h3>
               <p className="text-gray-600 mb-4">
-                Get detailed neighborhood reports including schools, crime rates, amenities, and future development plans.
+                Get detailed neighborhood reports including named public schools, amenities, and future development plans.
               </p>
               <div className="flex items-center text-green-600">
                 <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

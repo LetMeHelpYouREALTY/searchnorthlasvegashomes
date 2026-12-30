@@ -337,7 +337,6 @@ export default function InvestmentGuidePage() {
                     <li>• Strong job market proximity</li>
                     <li>• Nearby public schools</li>
                     <li>• Planned infrastructure improvements</li>
-                    <li>• Public crime maps online</li>
                     <li>• Rental demand indicators</li>
                     <li>• Price appreciation potential</li>
                     <li>• Property tax rates</li>
