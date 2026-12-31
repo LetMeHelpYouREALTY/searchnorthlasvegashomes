@@ -183,8 +183,8 @@ export default function SitemapPage() {
                   <p className="text-gray-600 text-sm">Comprehensive resource library</p>
                 </li>
                 <li>
-                  <Link href="/lenders" className="text-blue-600 hover:text-blue-800 font-medium">Lenders</Link>
-                  <p className="text-gray-600 text-sm">Recommended mortgage lenders and financing options</p>
+                  <Link href="/lenders" className="text-blue-600 hover:text-blue-800 font-medium">Home Loans</Link>
+                  <p className="text-gray-600 text-sm">Loan types and pre-approval help</p>
                 </li>
                 <li>
                   <Link href="/legal/real-estate-law" className="text-blue-600 hover:text-blue-800 font-medium">Real Estate Law</Link>

@@ -257,11 +257,11 @@ export default function MortgageCalculatorPage() {
             Ready to Get Pre-Approved?
           </h2>
           <p className="text-xl mb-8">
-            Connect with our trusted mortgage lenders and get pre-approved for your North Las Vegas home.
+            Book a free buyer consultation and get connected with a lender for pre-approval.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/lenders" className="bg-white text-blue-600 hover:bg-gray-100 px-8 py-3">
-              Find Lenders
+              See loan options
             </Button>
             <Button href="/contact" className="border-2 border-white text-white hover:bg-white hover:text-blue-600 px-8 py-3">
               Contact Us

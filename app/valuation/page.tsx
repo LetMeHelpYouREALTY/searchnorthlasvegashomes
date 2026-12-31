@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import { CalendlyInline } from "../../components/CalendlyInline"
 import { calendlyUrl } from "../../lib/calendly"
+import { RealScoutEmbed } from "../../components/RealScoutEmbed"
 import { Button } from "components/Button/Button"
 
 export const metadata: Metadata = {
@@ -49,95 +50,17 @@ export default function ValuationPage() {
         </div>
       </section>
 
-      {/* Sample Valuation Results */}
+      {/* Quick Online Estimate */}
       <section className="py-16 bg-gray-50">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Sample Valuation Report
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              See what you'll get with our comprehensive valuation analysis
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Want a quick online estimate first?</h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Enter your address for an instant estimate. For a value from recent sales near you, book a time above.
             </p>
           </div>
-
-          <div className="grid lg:grid-cols-3 gap-8">
-            {/* Homebot Valuation Widget Container */}
-            <div className="lg:col-span-2">
-              <div 
-                id="homebot-valuation-container"
-                className="bg-white rounded-lg shadow-lg border border-gray-200 p-6"
-                style={{ 
-                  minHeight: '480px',
-                  boxShadow: '0 2px 8px rgba(0,0,0,0.08)'
-                }}
-              >
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Property Valuation</h3>
-                <div className="space-y-4">
-                  <div className="flex justify-between items-center p-4 bg-blue-50 rounded-lg">
-                    <span className="text-lg font-medium text-gray-900">Estimated Value</span>
-                    <span className="text-3xl font-bold text-blue-600">$425,000</span>
-                  </div>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="text-center p-4 bg-gray-50 rounded-lg">
-                      <div className="text-2xl font-bold text-green-600">+$15,000</div>
-                      <div className="text-sm text-gray-600">Value Increase</div>
-                    </div>
-                    <div className="text-center p-4 bg-gray-50 rounded-lg">
-                      <div className="text-2xl font-bold text-blue-600">3.7%</div>
-                      <div className="text-sm text-gray-600">Annual Growth</div>
-                    </div>
-                  </div>
-                  <div className="p-4 bg-gray-50 rounded-lg">
-                    <h4 className="font-semibold text-gray-900 mb-2">Market Analysis</h4>
-                    <p className="text-sm text-gray-600">
-                      Your property is valued in the top 25% of similar homes in the area. 
-                      Recent comparable sales support this valuation range.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* CloudCMA Widget Container */}
-            <div className="lg:col-span-1">
-              <div 
-                id="cloudcma-widget-container"
-                className="bg-white rounded-lg shadow-lg border border-gray-200 p-6"
-                style={{ 
-                  minHeight: '480px',
-                  boxShadow: '0 2px 8px rgba(0,0,0,0.08)'
-                }}
-              >
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Comparable Sales</h3>
-                <div className="space-y-4">
-                  <div className="border border-gray-200 rounded-lg p-3">
-                    <div className="flex justify-between items-start mb-2">
-                      <span className="font-medium text-gray-900">1234 Main St</span>
-                      <span className="text-green-600 font-semibold">$430,000</span>
-                    </div>
-                    <p className="text-sm text-gray-600">3 bed • 2 bath • 1,850 sq ft</p>
-                    <p className="text-xs text-gray-500">Sold 2 weeks ago</p>
-                  </div>
-                  <div className="border border-gray-200 rounded-lg p-3">
-                    <div className="flex justify-between items-start mb-2">
-                      <span className="font-medium text-gray-900">5678 Oak Ave</span>
-                      <span className="text-green-600 font-semibold">$415,000</span>
-                    </div>
-                    <p className="text-sm text-gray-600">3 bed • 2 bath • 1,800 sq ft</p>
-                    <p className="text-xs text-gray-500">Sold 1 month ago</p>
-                  </div>
-                  <div className="border border-gray-200 rounded-lg p-3">
-                    <div className="flex justify-between items-start mb-2">
-                      <span className="font-medium text-gray-900">9012 Pine St</span>
-                      <span className="text-green-600 font-semibold">$440,000</span>
-                    </div>
-                    <p className="text-sm text-gray-600">3 bed • 2.5 bath • 1,900 sq ft</p>
-                    <p className="text-xs text-gray-500">Sold 3 weeks ago</p>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div className="bg-white rounded-lg shadow-lg border border-gray-200 p-6">
+            <RealScoutEmbed tag="realscout-home-value" />
           </div>
         </div>
       </section>

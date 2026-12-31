@@ -61,13 +61,13 @@ export default function ResourcesPage() {
                 <span className="text-purple-600 text-xl">🏦</span>
               </div>
               <h3 className="text-xl font-semibold mb-3 text-gray-900">
-                Lender Directory
+                Home Loans & Pre-Approval
               </h3>
               <p className="text-gray-600 mb-4">
-                Connect with trusted mortgage lenders and get pre-approved quickly.
+                Learn the main loan types and book a free call to plan your pre-approval.
               </p>
               <Button href="/lenders" className="text-purple-600 hover:text-purple-700">
-                Find Lenders →
+                See loan options →
               </Button>
             </div>
           </div>

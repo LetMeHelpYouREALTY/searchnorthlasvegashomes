@@ -1,6 +1,8 @@
 import { Metadata } from "next"
+import Link from "next/link"
 import { Button } from "components/Button/Button"
-import { SearchForm } from "components/SearchForm"
+import { RealScoutEmbed } from "components/RealScoutEmbed"
+import { calendlyUrl } from "lib/calendly"
 
 export const metadata: Metadata = {
   title: "Search North Las Vegas Homes | Find Your Dream Home",
@@ -222,40 +224,31 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Interactive Tool Section */}
+      {/* Live Home Search Section */}
       <section className="py-16 bg-gray-50">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Try Our Interactive Home Search
+              Search North Las Vegas Homes for Sale
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Experience our powerful search tools and see how easy it is to find your perfect home
+              Type a neighborhood, ZIP code or address to see the homes for sale right now.
             </p>
           </div>
-          <div className="bg-white rounded-lg shadow-lg p-8 max-w-4xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <h3 className="text-2xl font-bold mb-4">Quick Property Search</h3>
-                <SearchForm />
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold mb-4">Featured Properties</h3>
-                <div className="space-y-4">
-                  <div className="border border-gray-200 rounded-lg p-4">
-                    <div className="bg-gray-200 h-32 rounded mb-3"></div>
-                    <h4 className="font-semibold">Beautiful 3BR Home</h4>
-                    <p className="text-gray-600 text-sm">North Las Vegas • $425,000</p>
-                    <p className="text-sm text-gray-500">1,850 sq ft • 3 bed • 2 bath</p>
-                  </div>
-                  <div className="border border-gray-200 rounded-lg p-4">
-                    <div className="bg-gray-200 h-32 rounded mb-3"></div>
-                    <h4 className="font-semibold">Modern Townhouse</h4>
-                    <p className="text-gray-600 text-sm">North Las Vegas • $350,000</p>
-                    <p className="text-sm text-gray-500">1,600 sq ft • 2 bed • 2.5 bath</p>
-                  </div>
-                </div>
-              </div>
+          <div className="bg-white rounded-lg shadow-lg p-8">
+            <RealScoutEmbed tag="realscout-advanced-search" />
+            <div className="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <a
+                href={calendlyUrl("showing", "button", "/")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-md bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700"
+              >
+                Book a showing with Dr. Jan
+              </a>
+              <Link href="/search" className="font-semibold text-blue-600 hover:text-blue-700">
+                See more homes for sale →
+              </Link>
             </div>
           </div>
         </div>
